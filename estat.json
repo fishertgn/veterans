@@ -88,9 +88,11 @@
   "proxims_2026-11-27": true,
   "dilluns_2026-11-30": true,
   "proxims_2026-12-03": true,
-  "proxims_2026-12-04": true
+  "proxims_2026-12-04": true,
+  "dilluns_2026-12-07": true,
+  "mensual_2026-11": true
  },
- "calendari_hash": "735205cc7d91376e22d108ccb09e34ab",
+ "calendari_hash": "a88468b0bb9d4878eaf452faaeb623b8",
  "ig_proxims": [
   "2026-09-25·Història DISSABTE 26 SET",
   "2026-09-25·Història DIUMENGE 27 SET",
@@ -197,6 +199,12 @@
    "id": "17932909512181430",
    "hash": "735205cc7d91376e22d108ccb09e34ab",
    "clau": "proxims_2026-12-04"
+  },
+  "resultats_2026-12-04": {
+   "id": "18113293091571209"
+  },
+  "classificacio_2026-12-04": {
+   "id": "17961049665271173"
   }
  },
  "ig_posts_errors": {},
