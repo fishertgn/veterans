@@ -109,9 +109,10 @@
   "mensual_2026-11": true,
   "proxims_2026-12-10": true,
   "proxims_2026-12-11": true,
-  "dilluns_2026-12-14": true
+  "dilluns_2026-12-14": true,
+  "proxims_2026-12-17": true
  },
- "calendari_hash": "46583039824876af21324a550670a6b2",
+ "calendari_hash": "915df6f7a4e5c39c78ca86adcc5f11f6",
  "ig_proxims": [
   "2026-09-25·Història DISSABTE 26 SET",
   "2026-09-25·Història DIUMENGE 27 SET",
@@ -124,7 +125,9 @@
   "2026-12-05·735205cc7d·Història DISSABTE 5 DES",
   "2026-12-12·50a3c9a756·Història DISSABTE 12 DES",
   "2026-12-13·9cf44c97ba·Història DIUMENGE 13 DES",
-  "2026-12-12·e1028a2b22·Història DISSABTE 12 DES"
+  "2026-12-12·e1028a2b22·Història DISSABTE 12 DES",
+  "2026-12-19·fa7b892a87·Història DISSABTE 19 DES",
+  "2026-12-20·21e09c9755·Història DIUMENGE 20 DES"
  ],
  "ig": {
   "8049": "18335714461277079",
@@ -210,7 +213,9 @@
   "2026-11-29": "9367eb4e7c",
   "2026-12-05": "735205cc7d",
   "2026-12-12": "e1028a2b22",
-  "2026-12-13": "9cf44c97ba"
+  "2026-12-13": "9cf44c97ba",
+  "2026-12-19": "fa7b892a87",
+  "2026-12-20": "21e09c9755"
  },
  "ig_posts": {
   "proxims_2026-11-20": {
@@ -256,6 +261,11 @@
   },
   "classificacio_2026-12-11": {
    "id": "17960148969030297"
+  },
+  "proxims_2026-12-18": {
+   "id": "18122498830825595",
+   "hash": "915df6f7a4e5c39c78ca86adcc5f11f6",
+   "clau": "proxims_2026-12-18"
   }
  },
  "ig_posts_errors": {},
