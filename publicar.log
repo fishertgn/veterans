@@ -1162,3 +1162,5 @@ NameError: name 'IG' is not defined
 2026-12-27 23:01 resultats 2026-12-25..2026-12-27: 0 jugats, 0 nous
 2026-12-27 23:31 resultats 2026-12-25..2026-12-27: 0 jugats, 0 nous
 2026-12-27 23:41 resultats 2026-12-25..2026-12-27: 0 jugats, 0 nous
+2026-12-28 09:08 ERROR telegram sendMessage golejadors 429
+2026-12-28 09:10 dilluns enviat
